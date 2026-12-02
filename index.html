@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — CultoPlay</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --text: #102033;
+      --muted: #526478;
+      --primary: #163a63;
+      --accent: #0f766e;
+      --border: #dce5f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      font-family: "Inter", "Segoe UI", Roboto, system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 32px;
+      box-shadow: 0 6px 24px rgba(16, 32, 51, 0.06);
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(15, 118, 110, 0.12);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    h1 {
+      margin: 12px 0 6px;
+      font-size: 28px;
+      color: var(--primary);
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 8px;
+      font-size: 18px;
+      color: var(--primary);
+    }
+    p, li {
+      font-size: 15px;
+      color: var(--text);
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .highlight {
+      background: #f0f7ff;
+      border-left: 4px solid var(--primary);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 18px 0;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid var(--border);
+      margin: 32px 0;
+    }
+    footer {
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Extensão de Navegador</span>
+    <h1>Política de Privacidade — CultoPlay</h1>
+    <p class="updated">Última atualização: dezembro de 2026</p>
+
+    <div class="highlight">
+      <strong>Resumo direto:</strong> O <strong>CultoPlay — Organizador de YouTube para Igrejas</strong>
+      não coleta, não rastreia, não vende e não envia seus dados pessoais para servidores externos.
+      Todas as suas listas de músicas, playlists salvas e preferências ficam armazenadas localmente no seu próprio navegador.
+    </div>
+
+    <h2>1. Dados armazenados localmente</h2>
+    <p>Para funcionar corretamente, a extensão utiliza o armazenamento local do navegador (<code>chrome.storage.local</code>) para salvar exclusivamente:</p>
+    <ul>
+      <li>Nomes, datas e categorias das listas de cultos criadas por você;</li>
+      <li>Links, títulos, nomes de canais e ordem dos vídeos do YouTube adicionados manualmente às suas listas;</li>
+      <li>Links de playlists ou canais do YouTube cadastrados por você na aba <em>Playlists Recentes</em>;</li>
+      <li>Preferências de interface e reprodução (modo pausa/contínuo, tema claro/escuro e monitor escolhido para o projetor).</li>
+    </ul>
+    <p>Esses dados nunca saem do seu computador, exceto quando você usa voluntariamente a função <strong>Exportar backup (.json)</strong> para salvar um arquivo local.</p>
+
+    <h2>2. Permissões utilizadas e finalidade</h2>
+    <ul>
+      <li><strong>sidePanel:</strong> exibe o painel lateral do CultoPlay ao lado do YouTube para organizar e controlar a sequência do culto.</li>
+      <li><strong>storage:</strong> salva suas listas, playlists favoritas e preferências localmente no navegador.</li>
+      <li><strong>tabs:</strong> permite abrir os vídeos escolhidos na aba do YouTube ou na janela dedicada do projetor e sincronizar o estado de reprodução.</li>
+      <li><strong>system.display:</strong> detecta os monitores conectados (ex.: 2ª tela / projetor) para posicionar a janela limpa do projetor automaticamente na tela selecionada.</li>
+      <li><strong>Acesso ao domínio <code>https://www.youtube.com/*</code>:</strong> injeta o botão "+ Culto" nas páginas do YouTube, gerencia a pausa automática ao fim de cada música, limpa a visualização na janela do projetor e consulta os vídeos recentes apenas das playlists do YouTube cadastradas por você.</li>
+    </ul>
+
+    <h2>3. Coleta, compartilhamento e venda de dados</h2>
+    <p>O CultoPlay:</p>
+    <ul>
+      <li><strong>Não coleta</strong> informações pessoais identificáveis (nome, e-mail, endereço, telefone ou histórico geral de navegação);</li>
+      <li><strong>Não utiliza</strong> rastreadores de terceiros, cookies de publicidade ou ferramentas de analytics invasivas;</li>
+      <li><strong>Não vende nem compartilha</strong> dados de usuários com terceiros.</li>
+    </ul>
+
+    <h2>4. Serviços de terceiros</h2>
+    <p>
+      Ao reproduzir vídeos ou consultar playlists públicas cadastradas por você, seu navegador realiza requisições diretamente para o <strong>YouTube (Google LLC)</strong>, que é regido pela própria Política de Privacidade do Google. O CultoPlay não é afiliado, endossado ou patrocinado pelo YouTube ou pelo Google.
+    </p>
+
+    <h2>5. Controle e exclusão dos dados</h2>
+    <p>
+      Você tem controle total sobre os seus dados. É possível excluir listas ou playlists a qualquer momento dentro da extensão, ou remover completamente todos os dados locais desinstalando a extensão no navegador.
+    </p>
+
+    <h2>6. Contato</h2>
+    <p>
+      Em caso de dúvidas sobre esta Política de Privacidade ou suporte à extensão, entre em contato pelo e-mail:
+      <strong><a href="mailto:conta.pessoal.ytb.unob@gmail.com" style="color: var(--primary);">conta.pessoal.ytb.unob@gmail.com</a></strong>.
+    </p>
+
+    <hr />
+
+    <h2>Privacy Policy Summary (English)</h2>
+    <p>
+      <strong>CultoPlay — Organizador de YouTube para Igrejas</strong> does not collect, store on external servers, sell, or share any personal user data. All worship playlists, video sequences, saved YouTube playlist URLs, and display/playback preferences are stored strictly locally in the user's browser via <code>chrome.storage.local</code>.
+    </p>
+    <p>
+      Permissions (<code>sidePanel</code>, <code>storage</code>, <code>tabs</code>, <code>system.display</code>, and host access limited exclusively to <code>https://www.youtube.com/*</code>) are used solely to organize YouTube worship sequences, pause between songs, fetch recent videos from user-specified YouTube playlists, and project clean video playback onto a secondary display.
+    </p>
+
+    <footer>
+      CultoPlay — Organizador de YouTube para Igrejas
+    </footer>
+  </main>
+</body>
+</html>
